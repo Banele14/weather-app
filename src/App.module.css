@@ -1,0 +1,59 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.loading {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #4a90e2;
+  border-top: 6px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.error {
+  color: #e63946;
+  font-size: 1.25rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.refreshButton {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #4a90e2, #50e3c2);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.4);
+  touch-action: manipulation; /* Improves touch responsiveness */
+  -webkit-tap-highlight-color: transparent; /* Removes tap highlight on mobile */
+}
+
+.refreshButton:hover,
+.refreshButton:active {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.6);
+}
+
+.refreshButton:active {
+  transform: scale(0.95);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
