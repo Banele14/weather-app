@@ -9,7 +9,7 @@ function App() {
   const [weather, setWeather] = useState(null);
   const [forecast, setForecast] = useState(null);
 
-  const API_KEY = '5c8fc37a7d1688f175207d060b5534d9'; // Replace with your valid key
+  const API_KEY = import.meta.env.VITE_API_KEY;
 
   const getLocation = () => {
     setLoading(true);
